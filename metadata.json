@@ -1,0 +1,7 @@
+{
+  "name": "FinVision: AI Financial Tracker",
+  "description": "A personal finance companion that helps users track income and expenses, visualize spending patterns, and get AI-driven financial insights using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
